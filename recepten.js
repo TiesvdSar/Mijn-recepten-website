@@ -493,5 +493,41 @@ const recipes = [
             "Verwarm het Turks brood 5–6 minuten in een voorverwarmde oven op 200 °C tot het knapperig is. Snijd in stukken en open ze als een zakje.",
             "Smeer tzatziki in het brood, vul met gehakt, rode kool en salade, en eindig met nog een lepel tzatziki."
         ]
+    },
+    {
+        "id": 14,
+        "title": "Aziatische lasagne",
+        "description": "Lasagne met een Aziatische twist: gehakt met wokgroenten, taugé en ketjap, in laagjes met lasagnebladen en gegratineerd met belegen kaas.",
+        "categories": [
+            "Hoofdgerecht",
+            "Gehakt",
+            "Aziatisch",
+            "Ovenschotel"
+        ],
+        "prepTime": "15 min",
+        "cookTime": "45 min",
+        "servings": 4,
+        "image": "images/aziatische-lasagne.svg",
+        "ingredients": [
+            "Lasagnebladen",
+            "800 gram gehakt",
+            "Ruime hoeveelheid gesneden Aziatische groenten (Chinees of Thais)",
+            "1 bakje taugé",
+            "Eventueel extra ui en knoflook",
+            "1 rode peper (niet nodig bij Thaise groenten, daar zit het al in)",
+            "Ketjap manis naar smaak",
+            "Peper, zout, Aziatische kruiden en knoflook naar smaak",
+            "Eventueel sambal voor extra pit",
+            "Geraspte belegen kaas"
+        ],
+        "instructions": [
+            "Fruit de ui, knoflook en rode peper in een pan met wat olie en bak daarna het gehakt rul.",
+            "Voeg de kruiden toe.",
+            "Doe de Aziatische groenten en de taugé erbij en bak ze kort mee.",
+            "Voeg ketjap manis toe en eventueel sambal of extra kruiden. Proef even wat er nog nodig is.",
+            "Maak in een ovenschaal laagjes: een dunne laag gehakt, lasagnebladen, gehakt, lasagnebladen en eindig met gehakt.",
+            "Strooi ruim geraspte kaas over het geheel.",
+            "Bak de lasagne in de oven volgens de tijd en temperatuur op de verpakking van de lasagnebladen. Eet smakelijk!"
+        ]
     }
 ];
