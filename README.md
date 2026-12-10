@@ -4,7 +4,7 @@ Mijn persoonlijke receptenwebsite: **[recepten.tiesvandersar.nl](https://recepte
 
 ## Functies
 
-- Zoeken op naam en ingrediënt.
+- Zoeken op naam en beschrijving.
 - Filteren op categorie, bereidingstijd en aantal personen.
 - Hoeveelheden automatisch omrekenen naar het gekozen aantal personen.
 - Recepten delen via WhatsApp, e-mail of een gekopieerde link.
